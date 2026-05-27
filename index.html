@@ -861,8 +861,8 @@ var buildSteps=function(){
     el.appendChild(dv);
   });
   if(ST.missionDone){
-    var fins={2:{txt:'📡 신호 발사!',done:'✅ 발사 완료!'},
-               3:{txt:'🎯 안테나 복구!',done:'✅ 수리 완료!'}};
+    var fins={2:{txt:'📡 신호 발사!',done:'✅ 미션 완료!'},
+               3:{txt:'🎯 안테나 복구!',done:'✅ 미션 완료!'}};
     // Mission 1은 버튼 없음 (통신 송출로 끝남)
     if(!fins[ST.mis])return;
     var f=fins[ST.mis];
